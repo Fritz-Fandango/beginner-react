@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "minimatch": "^10.2.2",
+    "minimatch": "^11.0.8",
     "minimist": "^1.2.7"
   },
   "devDependencies": {}
